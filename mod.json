@@ -1,0 +1,36 @@
+{
+    "geode": "5.0.0",
+    "gd": {
+        "win": "2.2081",
+        "android": "2.2081",
+        "mac": "2.2081",
+        "ios": "2.2081"
+    },
+    "id": "itztailsprower.gdsakuraranked",
+    "name": "Ranked (Geometry Dash Sakura)",
+    "version": "1.0.0",
+    "developer": "ItzTailsPrower",
+    "description": "This mod stores your position in levels when you play ranked! uhh... i think, hehe~",
+    "settings": {
+        "gdps-url": {
+            "name": "GDPS Endpoint URL",
+            "description": "Base URL of your GDPS database folder (e.g. https://thisgdps.ps.fhgdps.com/database)",
+            "type": "string",
+            "default": "https://www.boomlings.com/database"
+        },
+        "lobby-level-id": {
+            "name": "Matchmaking Lobby Level ID",
+            "description": "Unlisted level ID on the GDPS used for matchmaking queues.",
+            "type": "int",
+            "default": 124
+        },
+        "sync-interval-ms": {
+            "name": "Position Sync Interval (ms)",
+            "description": "This is how often we store new positions).",
+            "type": "int",
+            "default": 600,
+            "min": 250,
+            "max": 3000
+        }
+    }
+}

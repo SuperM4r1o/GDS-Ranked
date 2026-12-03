@@ -16,7 +16,7 @@
             "name": "GDPS Endpoint URL",
             "description": "Base URL of your GDPS database folder (e.g. https://thisgdps.ps.fhgdps.com/database)",
             "type": "string",
-            "default": "https://www.boomlings.com/database"
+            "default": "https://t5sakura.ps.fhgdps.com/database"
         },
         "lobby-level-id": {
             "name": "Matchmaking Lobby Level ID",
